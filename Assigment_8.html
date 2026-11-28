@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-class nâng cao - Bài 8</title>
+<link rel="stylesheet" href="style_for_assignment_8.css">
+</head>
+<body>
+
+<h1>Pseudo-class nâng cao - Bài 8</h1>
+<p class="gioi-thieu">Ba phần: :has(), :checked và :not().</p>
+
+<h2>1. :has() - Chọn thẻ cha theo nội dung bên trong</h2>
+<div class="hang-card">
+<div class="card">
+<img src="anh.jpg" alt="Ảnh sản phẩm">
+<h3>Card có ảnh</h3>
+<p>Card này có ảnh nên viền đậm và nền khác.</p>
+</div>
+<div class="card">
+<h3>Card không có ảnh</h3>
+<p>Card này không có ảnh nên viền mỏng bình thường.</p>
+</div>
+</div>
+
+<h2>2. :checked - Làm tab chỉ bằng CSS</h2>
+<div class="tab-box">
+<input type="radio" name="tab" id="tab1" checked>
+<input type="radio" name="tab" id="tab2">
+<input type="radio" name="tab" id="tab3">
+<div class="tab-nut">
+<label for="tab1" class="nut1">Giới thiệu</label>
+<label for="tab2" class="nut2">Bài học</label>
+<label for="tab3" class="nut3">Bài tập</label>
+</div>
+<div class="tab-panel panel1">
+<p>Nội dung tab Giới thiệu.</p>
+</div>
+<div class="tab-panel panel2">
+<p>Nội dung tab Bài học.</p>
+</div>
+<div class="tab-panel panel3">
+<p>Nội dung tab Bài tập.</p>
+</div>
+</div>
+
+<h2>3. :checked - Làm menu đóng mở</h2>
+<div class="menu-box">
+<input type="checkbox" id="menu-check">
+<label for="menu-check" class="menu-nut">Menu</label>
+<ul class="menu-list">
+<li><a href="#">Trang chủ</a></li>
+<li><a href="#">Sản phẩm</a></li>
+<li><a href="#">Dịch vụ</a></li>
+<li><a href="#">Liên hệ</a></li>
+</ul>
+</div>
+
+<h2>4. :not() - Loại trừ phần tử không cần chọn</h2>
+<ul class="danh-sach">
+<li class="da-hoc">Bài 5: Flexbox - đã học xong</li>
+<li class="da-hoc">Bài 6: Responsive - đã học xong</li>
+<li>Bài 7: BEM và cách đặt tên class - chưa học</li>
+<li>Bài 8: Pseudo-class nâng cao - chưa học</li>
+</ul>
+
+</body>
+</html>
